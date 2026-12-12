@@ -1,3 +1,4 @@
+// https://github.com/Noxem-droid/First_programme_C Noxem Public repo
 // First C script by Noxem 2026
 // A little more/less game
 // Made using koor.fr
